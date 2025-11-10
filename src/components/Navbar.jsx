@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 const navItems = [
   { name: "Home", href: "#hero" },
   { name: "About", href: "#about" },
+  { name: "Education", href: "#education" },
   { name: "Skills", href: "#skills" },
   { name: "Projects", href: "#projects" },
   { name: "Contact", href: "#contact" },
@@ -34,19 +35,15 @@ export const Navbar = () => {
           className="text-xl font-bold text-primary flex items-center"
           href="#hero"
         >
-          <span className="relative z-10">
-            <span className="text-glow text-foreground"> PedroTech </span>{" "}
-            Portfolio
-          </span>
         </a>
 
         {/* desktop nav */}
-        <div className="hidden md:flex space-x-8">
+        <div className="hidden md:flex space-x-4">
           {navItems.map((item, key) => (
             <a
               key={key}
               href={item.href}
-              className="text-foreground/80 hover:text-primary transition-colors duration-300"
+              className="px-5 py-2 rounded-full border border-primary/30 bg-primary/5 text-foreground/80 hover:bg-primary hover:text-primary-foreground hover:shadow-[0_0_15px_rgba(139,92,246,0.5)] transition-all duration-300"
             >
               {item.name}
             </a>
@@ -77,7 +74,7 @@ export const Navbar = () => {
               <a
                 key={key}
                 href={item.href}
-                className="text-foreground/80 hover:text-primary transition-colors duration-300"
+                className="px-6 py-3 rounded-full border border-primary/30 bg-primary/5 text-foreground/80 hover:bg-primary hover:text-primary-foreground hover:shadow-[0_0_15px_rgba(139,92,246,0.5)] transition-all duration-300"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {item.name}
